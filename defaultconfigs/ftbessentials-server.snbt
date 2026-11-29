@@ -1,7 +1,10 @@
-# /tpa do FTB desligado: o mod Galera Extras cuida do TPA (com /tpconfig)
+# /tpa e /spawn do FTB desligados: o mod Extras do Servidor cuida deles (com /tpconfig e animação)
 {
 	teleportation: {
 		tpa: {
+			enabled: false
+		}
+		spawn: {
 			enabled: false
 		}
 		home: {

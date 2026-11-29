@@ -6,7 +6,7 @@ hash = "5348fb1d920387f892616090caf98da91f4fabd8919ce89ad7361e66e189c41e"
 
 [[files]]
 file = "defaultconfigs/ftbessentials-server.snbt"
-hash = "38fd61fbdb298dcfd7208118bc2e4d31d763bba2fcd122b1f72850fa7ec4225a"
+hash = "896aafd89a958a5ba8da76522d4244360f0515cede3694ba377c15477c159427"
 
 [[files]]
 file = "defaultconfigs/galera-server.toml"
@@ -218,8 +218,8 @@ hash = "9b05d7e7b0656cb566ee148ed77de8c23d9a1f93d9adf2c63813172d2e2f6719"
 metafile = true
 
 [[files]]
-file = "mods/galera-1.1.0.jar"
-hash = "cca26a0ca1d702c1bbaa0879d7173b550702f48d52e020dd395570994f0aa7dd"
+file = "mods/galera-1.2.0.jar"
+hash = "27282aac1dc3f9f7240b70ef5e122bf89608f4db323ea8be6acd860d209a0a62"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
