@@ -1,0 +1,19 @@
+[reinicio]
+	#Reinicia o servidor automaticamente a cada X horas (0 = desliga). Precisa do Docker com restart: unless-stopped.
+	intervaloHoras = 6.0
+	#Quanto tempo dura uma votação de reinício (segundos)
+	duracaoVotacao = 60
+	#Minutos de espera entre votações
+	esperaEntreVotacoes = 10
+	#Porcentagem de SIM (dos jogadores online) para aprovar
+	porcentagemAprovar = 51
+	#Segundos entre a votação passar e o servidor reiniciar
+	atrasoAposVotacao = 30
+
+[tpa]
+	#Segundos até um pedido de TP expirar
+	expiraEm = 60
+	#Segundos parado antes de teleportar (com animação). 0 = instantâneo
+	aquecimento = 3
+	#Segundos de espera entre teleportes do mesmo jogador
+	espera = 10

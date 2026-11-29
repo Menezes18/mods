@@ -1,0 +1,13 @@
+name = "Mekanical Create | 通用动力"
+filename = "mekanicalcreate-0.2.7+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Pr8AqVWP/versions/ouJL4uq3/mekanicalcreate-0.2.7%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "69f1f8450028f5ac7dc46cd484cbd1b6db914bdb154993df559f042fea75501d22eed53b0ad52c59584bdb55dcd9045b8526700005048ad5ae352a24b48103ad"
+
+[update]
+[update.modrinth]
+mod-id = "Pr8AqVWP"
+version = "ouJL4uq3"

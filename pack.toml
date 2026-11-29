@@ -1,0 +1,13 @@
+name = "Galera Craft"
+author = "Gustavo"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a6e7cb5333992857a4648e0114cc98a9fb8a6748da3aa43d224332fc61c675ba"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

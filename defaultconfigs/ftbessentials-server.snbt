@@ -1,0 +1,11 @@
+# /tpa do FTB desligado: o mod Galera Extras cuida do TPA (com /tpconfig)
+{
+	teleportation: {
+		tpa: {
+			enabled: false
+		}
+		home: {
+			max: 3
+		}
+	}
+}

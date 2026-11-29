@@ -1,0 +1,7 @@
+# Menos lag: chunks forcados so ficam carregados com alguem do time online
+{
+	force_load_mode: "never"
+	max_force_loaded_chunks: 16
+	max_idle_days_before_unforce: 7.0d
+	max_idle_days_before_unclaim: 60.0d
+}
