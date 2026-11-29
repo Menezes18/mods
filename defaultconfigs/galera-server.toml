@@ -1,19 +1,44 @@
+
 [reinicio]
 	#Reinicia o servidor automaticamente a cada X horas (0 = desliga). Precisa do Docker com restart: unless-stopped.
+	#Range: 0.0 ~ 168.0
 	intervaloHoras = 6.0
 	#Quanto tempo dura uma votação de reinício (segundos)
+	#Range: 10 ~ 600
 	duracaoVotacao = 60
 	#Minutos de espera entre votações
+	#Range: 0 ~ 1440
 	esperaEntreVotacoes = 10
 	#Porcentagem de SIM (dos jogadores online) para aprovar
+	#Range: 1 ~ 100
 	porcentagemAprovar = 51
 	#Segundos entre a votação passar e o servidor reiniciar
+	#Range: 5 ~ 600
 	atrasoAposVotacao = 30
+	#Alerta de lag: avisa todo mundo quando o tick passar de X ms (50 = 20 TPS, 66 = 15 TPS)
+	#Range: 51 ~ 1000
+	alertaLagMs = 66
+	#Por quantos segundos seguidos o lag precisa durar para avisar
+	#Range: 10 ~ 3600
+	alertaLagSegundos = 60
 
 [tpa]
 	#Segundos até um pedido de TP expirar
+	#Range: 10 ~ 600
 	expiraEm = 60
 	#Segundos parado antes de teleportar (com animação). 0 = instantâneo
+	#Range: 0 ~ 30
 	aquecimento = 3
 	#Segundos de espera entre teleportes do mesmo jogador
+	#Range: 0 ~ 3600
 	espera = 10
+
+[comida]
+	#Kit do /comida (uma vez por dia, vira à meia-noite de Brasília). Formato: item*quantidade
+	kit = ["minecraft:bread*32"]
+
+[brincadeiras]
+	#Segundos de espera entre brincadeiras do mesmo jogador
+	#Range: 0 ~ 600
+	espera = 8
+
