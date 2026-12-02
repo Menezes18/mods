@@ -3,9 +3,10 @@
 Modpack Forge 1.20.1 para jogar com os amigos.
 
 **Para instalar:** baixe e abra o [instalador](https://github.com/Menezes18/mods/releases/latest/download/Mods-Instalador.exe).
-Ele instala o launcher, o pack e o fundo com fotos. Depois é só entrar com a conta Microsoft e clicar em **Jogar**.
+Ele baixa os mods, instala o Forge e cria o perfil **Mods** no Minecraft Launcher oficial.
+Depois é só escolher o perfil Mods no launcher e clicar em **Jogar**.
 
-Já usa o Prism Launcher? Vá em *Adicionar instância → Importar* e cole:
+Prefere o Prism Launcher? Vá em *Adicionar instância → Importar* e cole:
 `https://github.com/Menezes18/mods/releases/latest/download/Mods.zip`
 
-O jogo se atualiza sozinho toda vez que você clica em Jogar.
+Para atualizar os mods, abra o atalho **Mods** antes de jogar.
